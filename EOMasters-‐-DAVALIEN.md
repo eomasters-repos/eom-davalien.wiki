@@ -1,8 +1,5 @@
 ![davalien-logo_100.png](images/davalien-logo_100.png)
 
-EOMasters - DAVALIEN
-====================
-
 DAVALIEN - the **DA**ta **VALI**dation **EN**vironment projects provides an environment for validating EO data. It is
 intended for quality assurance of EO data and data processing software. It is based on
 [SNAP](https://step.esa.int/main/toolboxes/snap/) software and uses the [GPF](https://step.esa.int/main/wp-content/help/?version=9.0.0&helpid=gpf.overview).
