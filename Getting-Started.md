@@ -1,6 +1,3 @@
-How to get started
-==================
-
 ## Set up the Validation Environment
 
 Create a directory for the validation environment and create a subdirectory named `tests` in it.
