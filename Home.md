@@ -16,13 +16,3 @@ processing results of 3d party software can be tested, and it can be ensured tha
 accidentally while improving the processor. Only requirement is that SNAP can read the data.
 
 For details on how to use the environment see the [Getting Started](docs/GettingStarted.md) guide.
-
-## Feedback
-
-If you find issues or have suggestions for improvements and extensions, please use the issue tracker on GitHub or
-post on the [EOMasters forum](https://www.eomasters.org/forum).
-
-## Release Notes
-
-The release notes can be found [here](https://github.com/eomasters-repos/eom-validation-env/releases).
-
