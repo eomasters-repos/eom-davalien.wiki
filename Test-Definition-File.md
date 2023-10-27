@@ -1,5 +1,3 @@
-# Test Definition File
-
 The test definition files contained in the `tests` directory of the validation environment define the tests that will
 be executed. The test definition files are JSON files and must be named like `test-<test-name>.json`. You can create
 such files by installing the DAVALIEN module in SNAP and using the `Create DAVALIEN Test` action from the context menu
