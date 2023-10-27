@@ -1,5 +1,3 @@
-# Report Files
-
 The validation environment creates two report files, one JSON and one HTML file. The JSON file is intended to be used by
 automated processes, while the HTML file is intended for human consumption.
 
