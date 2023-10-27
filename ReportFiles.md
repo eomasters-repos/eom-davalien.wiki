@@ -5,7 +5,7 @@ automated processes, while the HTML file is intended for human consumption.
 
 ## HTML Report File
 
-![report.gif](..%2FlocalResources%2Fscreenshots%2Freport.gif)
+![report.gif](images/report.gif)
 
 The report starts with a summary of the executed validation environment.  
 It starts with the execution date and time, followed by the test names and tags used to filter the tests contained in
