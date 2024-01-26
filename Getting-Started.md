@@ -44,8 +44,8 @@ same
 resource in multiple tests and shortens the definition text.
 The type of resource is either `SRC`, `AUX` or `GPH`. Each element in the resource file must have a unique id and a
 path to the resource file, either absolute or relative to the validation environment directory.
-In the GPT call of the test definition the resource is then referenced `{TYPE:ID}`. For example `{SRC:SourceProduct}`,
-`{AUX:ShapeFile.shp}` or `{GPH:graph.xml}`.
+In the GPT call of the test definition the resource is then referenced by its `TYPE` and its `ID`. For example, `{SRC:product_ID}`,
+`{AUX:shapeFile_ID}` or `{GPH:graph_ID}`.
 
 A resource element can have the following elements:
 
