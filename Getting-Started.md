@@ -6,7 +6,7 @@ They must be named like `test-<test-name>.json`.
 You can create such files by installing the Product Validation Environment in SNAP and using
 the `Create EOM Validation Expectation` action from the context menu of the Product you want to test. Alternatively you
 can create the files manually, by using the provided template [test-def-template.json](resources/test-def-template.json).
-Details on the test definition files are described in the [Test Definition](Test-Definition-File.md) guide.
+Details on the test definition files are described in the [Test Definition](Test-Definition-File) guide.
 
 Now you are done. This is all what is needed to set up the validation environment. You can add more tests for more
 files, and you can add additional configuration and resource files.
