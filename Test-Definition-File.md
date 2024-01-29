@@ -49,9 +49,12 @@ The definition of the expected content of the product can have the following ele
         * `eps` - The allowed deviation of the pixel value.
     * `geoLocations` - The geolocations of the raster. The geolocation defines the latitude and longitude for a pixel
       position. The geolocation has the following elements:
-    * `pixel` - The pixel position. This is a list of two elements, the x and the y position. `[X, Y]`
-    * `geo` - The geolocation. This is a list of two elements, the latitude and the longitude. `[LAT, LON]`
-    * `eps` - The allowed deviation of the geolocation.
+        * `pixel` - The pixel position. This is a list of two elements, the x and the y position. `[X, Y]`
+        * `geo` - The geolocation. This is a list of two elements, the latitude and the longitude. `[LAT, LON]`
+        * `eps` - The allowed deviation of the geolocation.
+    * minimum - The minimum value of the data.
+    * maximum - The maximum value of the data.
+    * histogramBins - An array of integers of the histogram bins.
 * `vectorData` - The vector data expected to be contained in the product.
     * `name` - The name of the vector data.
     * `description` - The description of the vector data.
