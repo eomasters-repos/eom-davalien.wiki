@@ -11,9 +11,7 @@ A test definition can have the following elements:
 * `testName` - The name of the test. This is used to identify the test and to name the result files. This element is
   mandatory and must be unique.
 * `description` - A description of the test. This is used in the report files.
-* `gptCall` - The GPT call to execute. This is the same as you would use in the command line. This element is mandatory.
-  The GPT call should not specify a target product, this is up to the testing environment. The output format can be
-  specified, otherwise the ZNAP format is used.
+* `gptCall` - The GPT call to execute. This is the same as you would use in the command line with the reference to the 'gpt' executable. This element is mandatory. The GPT call should also not specify a target product, this is up to the testing environment. The output format can be specified, otherwise the ZNAP format is used.
 * `tags` - A list of tags that can be used to filter the tests to be executed.
 * `expectation` - The expected content of the product. This is a list of elements that are expected in the product.
   This element is mandatory.
