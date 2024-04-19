@@ -12,4 +12,4 @@ The environment can be executed from your IDE where you develop your GPF operato
 processing results of 3d party software can be tested, and it can be ensured that the result does not change
 accidentally while improving the processor. Only requirement is that SNAP can read the data.
 
-For details on how to use the environment see the [Getting Started](docs/GettingStarted.md) guide.
+For details on how to use the environment see the [[Getting Started|Getting-Started]] guide.
