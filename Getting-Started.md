@@ -97,3 +97,13 @@ Example:
 ```bash
 snap --validate /path/to/validation/environment -N=test-1,test-2 -T=Quick
 ```
+
+You should also add the options: `--nogui --nosplash`
+This prevents SNAP from showing the shplashscreen and starting the Graphical interface in the background.
+Example:
+
+```bash
+snap --nogui --nosplash --validate /path/to/validation/environment -N=test-1,test-2 -T=Quick
+```
+
+Due to an issue in SNAP you need to terminate the process by pressing CTRL+C. ([Issue: SNAP-927](https://senbox.atlassian.net/browse/SNAP-927))
