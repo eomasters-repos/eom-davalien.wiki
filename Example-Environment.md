@@ -12,6 +12,5 @@ On Unix
 
 `snap --nogui --nosplash --validate "/tmp/example-env/validEnv4Snap"`
 
-Due to an issue in SNAP you need to terminate the process by pressing **CTRL+C
-**. ([Issue: SNAP-927](https://senbox.atlassian.net/browse/SNAP-927))
-
+Due to an issue in SNAP you need to terminate the process by pressing **CTRL+C**.
+([Issue: SNAP-927](https://senbox.atlassian.net/browse/SNAP-927))
