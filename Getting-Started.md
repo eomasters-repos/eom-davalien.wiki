@@ -76,8 +76,7 @@ Example:
 
 ### SNAP
 
-After installing the Product Validation Environment in SNAP you can run the validation environment by using the
-command line and the following command:
+The DAVALIEN plugin is available via the SNAP Plugin Manager. After installing the Data Validation Environment in SNAP you can run the validation environment by using the command line and the following command:
 
 | Windows                                                          | Unix / Mac                                                     |
 |------------------------------------------------------------------|----------------------------------------------------------------|
