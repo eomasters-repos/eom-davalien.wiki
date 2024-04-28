@@ -7,9 +7,9 @@ You can create such files by installing the Product Validation Environment in SN
 
 Now you are done. This is all what is needed to set up the validation environment. You can add more tests for more files, and you can add additional configuration and resource files.
 
-### Additional Files
+## Additional Files
 
-#### Config File
+### Config File
 
 To configure the validation environment, you can add a file named `config.json` to the base directory of the environment.
 The following configuration options are available:
@@ -29,7 +29,7 @@ Example:
 }
 ```
 
-#### Resource File
+### Resource File
 
 You can add additional resource files to the base directory of the environment which define paths to resource files.
 Three different resource files are possible. The `source-products.json`, the `auxiliary-data.json` and
