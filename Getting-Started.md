@@ -29,7 +29,7 @@ Example:
 }
 ```
 
-## Resource File
+## Resource Files
 
 You can add additional resource files to the base directory of the environment which define paths to resource files.
 Three different resource files are possible. The `source-products.json`, the `auxiliary-data.json` and
