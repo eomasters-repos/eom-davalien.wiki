@@ -3,22 +3,18 @@
 Create a directory for the validation environment and create a subdirectory named `tests` in it.
 Within this directory add the test definition files. Those files are JSON files which define the tests to be executed.
 They must be named like `test-<test-name>.json`.
-You can create such files by installing the Product Validation Environment in SNAP and using
-the `Create EOM Validation Expectation` action from the context menu of the Product you want to test. Alternatively you
-can create the files manually, by using the provided template [test-def-template.json](resources/test-def-template.json).
-Details on the test definition files are described in the [Test Definition](Test-Definition-File) guide.
+You can create such files by installing the Product Validation Environment in SNAP and using the `Create DAVALIEN Test` action from the context menu of the Product you want to test. Alternatively, you can create the files manually, by using the provided template [test-def-template.json](resources/test-def-template.json). Details on the test definition files are described in the [Test Definition](Test-Definition-File) guide.
 
-Now you are done. This is all what is needed to set up the validation environment. You can add more tests for more
-files, and you can add additional configuration and resource files.
+Now you are done. This is all what is needed to set up the validation environment. You can add more tests for more files, and you can add additional configuration and resource files.
 
 ### Additional Files
 
 #### Config File
 
-To configure the validation environment you can add a file named `config.json` to the base directory of the environment.
+To configure the validation environment, you can add a file named `config.json` to the base directory of the environment.
 The following configuration options are available:
 
-* `rollingResults` - Number of validation results to keep. If not specified the last two results are kept.
+* `rollingResults` - Number of validation results to keep. If not specified, the last two results are kept.
 * `deleteResultAfterSuccess` - If true the product result files are deleted after a successful validation. In case of an
   error the result is kept. The default is `true`.
 * `openReport` - If set to `true` the HTML report will be opened in the browser. The default is `false`.
