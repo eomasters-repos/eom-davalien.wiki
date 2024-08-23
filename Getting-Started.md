@@ -22,6 +22,7 @@ The following configuration options are available:
 * `deleteResultAfterSuccess` - If true the product result files are deleted after a successful validation. In case of an
   error the result is kept. The default is `true`.
 * `openReport` - If set to `true` the HTML report will be opened in the browser. The default is `false`.
+* `defaultTargetFormat` - Defines the default target format for the processed data products. The default is `ZNAP`.
 
 Example:
 
