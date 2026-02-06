@@ -9,7 +9,7 @@ the [GPF](https://step.esa.int/main/wp-content/help/?version=10.0.0&helpid=gpf.o
 ![report_success.jpeg](images/report_success.jpeg)
 You can define tests by specifying the SNAP GPT command line call and the expected product content. The test environment
 will then execute the command and compare the result with the result that was expected. In the end you will get 2 report
-files, one JSON and one HTML file. They are explained on the [[Report File|Report-File]] page.
+files, one JSON and one HTML file. They are explained on the [[Report Files|Report-Files]] page.
 
 The environment can be executed from your IDE where you develop your GPF operator or from an installed SNAP. Even the
 processing results of 3d party software can be tested, and it can be ensured that the result does not change
