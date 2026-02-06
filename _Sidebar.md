@@ -1,5 +1,5 @@
 * ## [[EOMasters ‐ DAVALIEN|Home]]
 * ## [[Getting Started|Getting-Started]]
 * ## [[Test Definition File|Test-Definition-File]]
-* ## [[Report File|Report-Files]]
+* ## [[Report Files|Report-Files]]
 * ## [[Example Environment|Example-Environment]]
